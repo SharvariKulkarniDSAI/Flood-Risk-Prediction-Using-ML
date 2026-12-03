@@ -1,0 +1,79 @@
+Percentage_Rank,LGD,Official_District,State,Total_Records,Low_Risk,Medium_Risk,High_Risk,Average_Flood_Probability,Maximum_Flood_Probability,Actual_Floods,Predicted_Floods,High_Risk_Percentage,Actual_Flood_Percentage,Predicted_Flood_Percentage,Sample_Status
+1,473.0,Chandrapur,MAHARASHTRA,5,0,1,4,0.705,0.832,4,5,80.0,80.0,100.0,Sufficient for preliminary comparison
+2,467.0,Akola,MAHARASHTRA,7,1,3,3,0.601,0.859,6,5,42.857,85.714,71.429,Sufficient for preliminary comparison
+3,22.0,Mandi,HIMACHAL PRADESH,5,0,3,2,0.619,0.768,5,5,40.0,100.0,100.0,Sufficient for preliminary comparison
+4,294.0,Kokrajhar,ASSAM,5,1,2,2,0.522,0.741,5,3,40.0,100.0,60.0,Sufficient for preliminary comparison
+5,559.0,Kollam,KERALA,5,1,2,2,0.516,0.741,0,4,40.0,0.0,80.0,Sufficient for preliminary comparison
+6,49.0,Dehradun,UTTARAKHAND,5,1,2,2,0.497,0.748,2,3,40.0,40.0,60.0,Sufficient for preliminary comparison
+7,484.0,Nagpur,MAHARASHTRA,8,0,5,3,0.614,0.901,2,7,37.5,25.0,87.5,Sufficient for preliminary comparison
+8,54.0,Rudra Prayag,UTTARAKHAND,8,4,1,3,0.487,0.805,8,4,37.5,100.0,50.0,Sufficient for preliminary comparison
+9,472.0,Buldhana,MAHARASHTRA,6,0,4,2,0.632,0.703,5,6,33.333,83.333,100.0,Sufficient for preliminary comparison
+10,490.0,Pune,MAHARASHTRA,6,0,4,2,0.628,0.89,3,5,33.333,50.0,83.333,Sufficient for preliminary comparison
+11,480.0,Kolhapur,MAHARASHTRA,6,3,1,2,0.395,0.681,2,2,33.333,33.333,33.333,Sufficient for preliminary comparison
+12,500.0,Yavatmal,MAHARASHTRA,7,4,1,2,0.441,0.793,2,3,28.571,28.571,42.857,Sufficient for preliminary comparison
+13,20.0,Kullu,HIMACHAL PRADESH,8,0,6,2,0.463,0.738,4,2,25.0,50.0,25.0,Sufficient for preliminary comparison
+14,23.0,Shimla,HIMACHAL PRADESH,9,2,5,2,0.559,0.837,8,6,22.222,88.889,66.667,Sufficient for preliminary comparison
+15,281.0,Bongaigaon,ASSAM,9,5,2,2,0.376,0.788,4,2,22.222,44.444,22.222,Sufficient for preliminary comparison
+16,534.0,Dakshina Kannada,KARNATAKA,5,2,2,1,0.502,0.757,3,3,20.0,60.0,60.0,Sufficient for preliminary comparison
+17,478.0,Jalgaon,MAHARASHTRA,5,1,3,1,0.423,0.661,3,2,20.0,60.0,40.0,Sufficient for preliminary comparison
+18,522.0,Warangal,TELANGANA,5,2,2,1,0.4,0.673,1,3,20.0,20.0,60.0,Sufficient for preliminary comparison
+19,488.0,Osmanabad,MAHARASHTRA,5,3,1,1,0.368,0.715,0,2,20.0,0.0,40.0,Sufficient for preliminary comparison
+20,468.0,Amravati,MAHARASHTRA,6,1,4,1,0.513,0.873,5,4,16.667,83.333,66.667,Sufficient for preliminary comparison
+21,499.0,Washim,MAHARASHTRA,12,3,7,2,0.491,0.738,2,8,16.667,16.667,66.667,Sufficient for preliminary comparison
+22,485.0,Nanded,MAHARASHTRA,6,1,4,1,0.437,0.721,3,2,16.667,50.0,33.333,Sufficient for preliminary comparison
+23,289.0,Hailakandi,ASSAM,6,5,0,1,0.278,0.661,0,1,16.667,0.0,16.667,Sufficient for preliminary comparison
+24,482.0,Mumbai,MAHARASHTRA,7,2,4,1,0.512,0.661,5,5,14.286,71.429,71.429,Sufficient for preliminary comparison
+25,541.0,Kodagu,KARNATAKA,7,2,4,1,0.465,0.714,1,4,14.286,14.286,57.143,Sufficient for preliminary comparison
+26,566.0,Thrissur,KERALA,7,5,1,1,0.319,0.688,1,2,14.286,14.286,28.571,Sufficient for preliminary comparison
+27,565.0,Thiruvananthapuram,KERALA,23,8,12,3,0.395,0.765,0,11,13.043,0.0,47.826,Sufficient for preliminary comparison
+28,497.0,Thane,MAHARASHTRA,8,3,4,1,0.434,0.691,6,5,12.5,75.0,62.5,Sufficient for preliminary comparison
+29,617.0,Udalguri,ASSAM,8,5,2,1,0.315,0.669,2,3,12.5,25.0,37.5,Sufficient for preliminary comparison
+30,282.0,Cachar,ASSAM,9,6,2,1,0.299,0.669,0,2,11.111,0.0,22.222,Sufficient for preliminary comparison
+31,448.0,Junagadh,GUJARAT,11,4,6,1,0.409,0.756,6,4,9.091,54.545,36.364,Sufficient for preliminary comparison
+32,280.0,Barpeta,ASSAM,24,12,10,2,0.329,0.804,12,7,8.333,50.0,29.167,Sufficient for preliminary comparison
+33,286.0,Dibrugarh,ASSAM,28,14,12,2,0.363,0.721,16,12,7.143,57.143,42.857,Sufficient for preliminary comparison
+34,300.0,Sivasagar,ASSAM,15,6,8,1,0.386,0.665,11,7,6.667,73.333,46.667,Sufficient for preliminary comparison
+35,284.0,Dhemaji,ASSAM,31,18,11,2,0.332,0.729,13,6,6.452,41.935,19.355,Sufficient for preliminary comparison
+36,298.0,Nalbari,ASSAM,21,11,9,1,0.296,0.756,12,4,4.762,57.143,19.048,Sufficient for preliminary comparison
+37,612.0,Chirang,ASSAM,23,12,10,1,0.328,0.692,11,7,4.348,47.826,30.435,Sufficient for preliminary comparison
+38,283.0,Darrang,ASSAM,29,10,18,1,0.336,0.758,16,5,3.448,55.172,17.241,Sufficient for preliminary comparison
+39,439.0,Amreli,GUJARAT,5,0,5,0,0.456,0.52,0,4,0.0,0.0,80.0,Sufficient for preliminary comparison
+40,24.0,Sirmaur,HIMACHAL PRADESH,7,1,6,0,0.447,0.608,4,5,0.0,57.143,71.429,Sufficient for preliminary comparison
+41,620.0,Kishtwar,JAMMU & KASHMIR,5,1,4,0,0.443,0.557,3,4,0.0,60.0,80.0,Sufficient for preliminary comparison
+42,487.0,Nashik,MAHARASHTRA,5,1,4,0,0.435,0.599,2,3,0.0,40.0,60.0,Sufficient for preliminary comparison
+43,629.0,Pratapgarh,RAJASTHAN,6,2,4,0,0.425,0.634,2,2,0.0,33.333,33.333,Sufficient for preliminary comparison
+44,47.0,Chamoli,UTTARAKHAND,5,0,5,0,0.415,0.451,3,2,0.0,60.0,40.0,Sufficient for preliminary comparison
+45,285.0,Dhubri,ASSAM,14,5,9,0,0.406,0.656,7,6,0.0,50.0,42.857,Sufficient for preliminary comparison
+46,527.0,Belagavi,KARNATAKA,6,2,4,0,0.399,0.641,1,2,0.0,16.667,33.333,Sufficient for preliminary comparison
+47,536.0,Dharwad,KARNATAKA,5,1,4,0,0.374,0.447,3,1,0.0,60.0,20.0,Sufficient for preliminary comparison
+48,290.0,Jorhat,ASSAM,14,6,8,0,0.371,0.554,9,6,0.0,64.286,42.857,Sufficient for preliminary comparison
+49,10.0,Poonch,JAMMU & KASHMIR,7,3,4,0,0.368,0.624,4,2,0.0,57.143,28.571,Sufficient for preliminary comparison
+50,302.0,Tinsukia,ASSAM,8,2,6,0,0.361,0.563,0,2,0.0,0.0,25.0,Sufficient for preliminary comparison
+51,705.0,Biswanath,ASSAM,19,11,8,0,0.357,0.589,10,7,0.0,52.632,36.842,Sufficient for preliminary comparison
+52,651.0,Fazilka,PUNJAB,5,2,3,0,0.356,0.585,1,2,0.0,20.0,40.0,Sufficient for preliminary comparison
+53,621.0,Ramban,JAMMU & KASHMIR,6,2,4,0,0.351,0.529,4,1,0.0,66.667,16.667,Sufficient for preliminary comparison
+54,563.0,Palakkad,KERALA,5,2,3,0,0.351,0.507,0,1,0.0,0.0,20.0,Sufficient for preliminary comparison
+55,538.0,Kalaburagi,KARNATAKA,5,2,3,0,0.349,0.487,1,2,0.0,20.0,40.0,Sufficient for preliminary comparison
+56,706.0,Majuli,ASSAM,15,5,10,0,0.344,0.598,5,6,0.0,33.333,40.0,Sufficient for preliminary comparison
+57,554.0,Alappuzha,KERALA,7,3,4,0,0.336,0.605,1,3,0.0,14.286,42.857,Sufficient for preliminary comparison
+58,288.0,Golaghat,ASSAM,20,10,10,0,0.331,0.53,16,5,0.0,80.0,25.0,Sufficient for preliminary comparison
+59,299.0,Dima Hasao,ASSAM,6,3,3,0,0.328,0.54,0,2,0.0,0.0,33.333,Sufficient for preliminary comparison
+60,567.0,Wayanad,KERALA,9,6,3,0,0.324,0.657,1,1,0.0,11.111,11.111,Sufficient for preliminary comparison
+61,293.0,Karimganj,ASSAM,7,3,4,0,0.323,0.532,0,1,0.0,0.0,14.286,Sufficient for preliminary comparison
+62,301.0,Sonitpur,ASSAM,20,11,9,0,0.321,0.639,8,7,0.0,40.0,35.0,Sufficient for preliminary comparison
+63,295.0,Lakhimpur,ASSAM,29,17,12,0,0.302,0.533,13,6,0.0,44.828,20.69,Sufficient for preliminary comparison
+64,709.0,Hojai,ASSAM,11,7,4,0,0.294,0.547,1,3,0.0,9.091,27.273,Sufficient for preliminary comparison
+65,237.0,Papum Pare,ARUNACHAL PRADESH,5,4,1,0,0.294,0.353,2,0,0.0,40.0,0.0,Sufficient for preliminary comparison
+66,296.0,Marigaon,ASSAM,21,13,8,0,0.293,0.649,6,6,0.0,28.571,28.571,Sufficient for preliminary comparison
+67,287.0,Goalpara,ASSAM,16,9,7,0,0.29,0.617,7,3,0.0,43.75,18.75,Sufficient for preliminary comparison
+68,618.0,Kamrup Metro,ASSAM,14,9,5,0,0.285,0.447,6,1,0.0,42.857,7.143,Sufficient for preliminary comparison
+69,292.0,Karbi Anglong,ASSAM,9,6,3,0,0.282,0.487,0,1,0.0,0.0,11.111,Sufficient for preliminary comparison
+70,603.0,Nicobars,ANDAMAN & NICOBAR,8,5,3,0,0.28,0.551,4,1,0.0,50.0,12.5,Sufficient for preliminary comparison
+71,557.0,Kannur,KERALA,7,5,2,0,0.268,0.602,1,1,0.0,14.286,14.286,Sufficient for preliminary comparison
+72,649.0,Balrampur,CHHATTISGARH,5,4,1,0,0.258,0.361,3,0,0.0,60.0,0.0,Sufficient for preliminary comparison
+73,291.0,Kamrup,ASSAM,28,19,9,0,0.256,0.395,14,0,0.0,50.0,0.0,Sufficient for preliminary comparison
+74,616.0,Baksa,ASSAM,17,13,4,0,0.254,0.524,9,3,0.0,52.941,17.647,Sufficient for preliminary comparison
+75,297.0,Nagaon,ASSAM,28,20,8,0,0.233,0.511,11,4,0.0,39.286,14.286,Sufficient for preliminary comparison
+76,707.0,South Salmara Mancachar,ASSAM,7,6,1,0,0.232,0.491,0,1,0.0,0.0,14.286,Sufficient for preliminary comparison
+77,514.0,Nalgonda,TELANGANA,7,6,1,0,0.226,0.48,0,1,0.0,0.0,14.286,Sufficient for preliminary comparison
+78,564.0,Pathanamthitta,KERALA,5,4,1,0,0.216,0.362,1,0,0.0,20.0,0.0,Sufficient for preliminary comparison

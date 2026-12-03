@@ -99,6 +99,14 @@ The analysis highlights important flood-related variables, including:
 
 SHAP helps make the model's predictions more interpretable by explaining the contribution of individual features.
 
+### SHAP Feature Importance
+
+![Mean Absolute SHAP Values](Mean%20absolute%20SHAP%20value.png)
+
+### SHAP Summary Plot
+
+![SHAP Summary Plot](SHAP%20summary%20%28beeswarm%29%20plot.png)
+
 ## 9. Streamlit Application
 
 The project includes an interactive web application with two main pages.

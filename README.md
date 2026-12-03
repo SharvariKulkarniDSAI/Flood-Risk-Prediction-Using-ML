@@ -219,3 +219,11 @@ It provides an interactive way to explore flood predictions and district-level r
 ---
 
 **Developed as part of MSc Data Science and AI project work.**
+
+## Author
+
+**Sharvari Kulkarni**
+
+MSc Data Science and AI
+
+GitHub: [SharvariKulkarniDSAI](https://github.com/SharvariKulkarniDSAI)
